@@ -1,5 +1,5 @@
 ### 규칙
-- [Naming Convention]()
+- [Naming Convention](https://github.com/boostcampwm-2021/WEB19_/wiki/Naming-Convention)
 - [Branch Rule]()
 - [Commit Rule]()
 
