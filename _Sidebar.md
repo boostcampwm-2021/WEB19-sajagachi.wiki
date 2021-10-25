@@ -1,5 +1,5 @@
 ### 📖 개발문서
-
+- [기술스택](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 ### 🚥 규칙
 - [Ground Rule](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/Ground-Rule)
 - [Naming Convention](https://github.com/boostcampwm-2021/WEB19_/wiki/Naming-Convention)
