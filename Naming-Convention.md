@@ -1,0 +1,5 @@
+- 변수, 함수 : `camelCase`
+- 컴포넌트 : `PascalCase`
+- 상수 : `UPPERCASE_SNAKE_CASE`
+- 폴더 : `kebab-case`
+- 파일 : `camelCase` 단, 컴포넌트는 `pascalCase`로 작성
