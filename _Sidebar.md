@@ -9,3 +9,4 @@
 
 
 ### 🕙 데일리 스크럼
+- [10월 26일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
