@@ -9,5 +9,5 @@
 
 
 ### 🕙 데일리 스크럼
-- [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)\
-- [10월 27일 수요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/10%EC%9B%94-27%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
+- [10월 27일 수요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1027-Daily-Scrum)
