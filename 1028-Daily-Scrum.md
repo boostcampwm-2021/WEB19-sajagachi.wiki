@@ -31,4 +31,3 @@ Delete
 
 
 # 해야할 것
-1027 Daily Scrum
