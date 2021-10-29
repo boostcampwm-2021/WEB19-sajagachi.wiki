@@ -14,3 +14,6 @@
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
 - [10월 27일 수요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1027-Daily-Scrum)
 - [10월 28일 목요일](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/1028-Daily-Scrum)
+
+### 💭 회고록
+- [1주차](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
