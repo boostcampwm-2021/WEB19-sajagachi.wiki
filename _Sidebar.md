@@ -2,6 +2,7 @@
 - [기술스택](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [기능](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/%EA%B8%B0%EB%8A%A5)
 - [기획서](https://www.figma.com/file/vzFbuNGcSRxpvG7Zma7rQx/%EC%82%AC%EC%9E%90%EA%B0%99%EC%9D%B4)
+- [스토리](https://docs.google.com/spreadsheets/d/1cXYQpNHGweEUXEMGLWghVJOcbHzv6ascIwQowCPS3Ys/edit#gid=0)
 ### 🚥 규칙
 - [Ground Rule](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/Ground-Rule)
 - [Naming Convention](https://github.com/boostcampwm-2021/WEB19_/wiki/Naming-Convention)
