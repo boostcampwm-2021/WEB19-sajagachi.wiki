@@ -9,6 +9,9 @@
 - [Commit Rule](https://github.com/boostcampwm-2021/WEB19_/wiki/Commit-Rule)
 - [Branch Rule](https://github.com/boostcampwm-2021/WEB19_/wiki/Branch-Rule)
 
+### 🤔 스프린트 회의
+- [2주차]()
+
 
 ### 🕙 데일리 스크럼
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
