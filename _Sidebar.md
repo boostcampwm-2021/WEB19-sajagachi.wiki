@@ -4,6 +4,8 @@
 - [기획서](https://www.figma.com/file/vzFbuNGcSRxpvG7Zma7rQx/%EC%82%AC%EC%9E%90%EA%B0%99%EC%9D%B4)
 - [스토리](https://docs.google.com/spreadsheets/d/1cXYQpNHGweEUXEMGLWghVJOcbHzv6ascIwQowCPS3Ys/edit#gid=0)
 - [API](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/API-%EC%84%A4%EA%B3%84)
+- [ERD](https://www.erdcloud.com/d/QazSeEKFscK4yRnYN)
+
 ### 🚥 규칙
 - [Ground Rule](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/Ground-Rule)
 - [Naming Convention](https://github.com/boostcampwm-2021/WEB19_/wiki/Naming-Convention)
