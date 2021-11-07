@@ -21,7 +21,7 @@
 
 ### 📔 학습
 - [IntersectionObserver](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/IntersectionObserver)
-
+- [B-Tree](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/B-Tree)
 ### 🕙 데일리 스크럼
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
 - [10월 27일 수요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1027-Daily-Scrum)
