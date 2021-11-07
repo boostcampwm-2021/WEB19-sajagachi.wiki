@@ -7,7 +7,7 @@
 - [ERD](https://www.erdcloud.com/d/QazSeEKFscK4yRnYN)
 
 ### ✏ 학습
-- [Web Server]()
+- [Web Server & Web Application Server](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84%EC%99%80-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%84%9C%EB%B2%84)
 
 ### 🚥 규칙
 - [Ground Rule](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/Ground-Rule)
