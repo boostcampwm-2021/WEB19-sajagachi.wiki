@@ -11,8 +11,8 @@
 - 최소차수는 자식 수의 하한 값이며, 최소차수가 t라면 M = 2t - 1을 만족한다 (최소차수 t가 2라면 3차 B트리이며, Key의 하한은 1개이다)
 
 ## 3차 B 트리의 예
+![](https://i.imgur.com/bkKosMu.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/45233df6-5d23-4519-8e69-34d26e603a4c/Untitled.png)
 
 - 각 key의 앞 쪽 포인터는, 해당 key 보다 작은 key를 가르키는 포인터가 존재한다.
 - 각 key의 뒤 쪽 포인터는, 해당 key 보다 큰 key를 가르키는 포인터가 존재한다.
