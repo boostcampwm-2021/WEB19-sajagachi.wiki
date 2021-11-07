@@ -6,10 +6,6 @@
 - [API](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/API-%EC%84%A4%EA%B3%84)
 - [ERD](https://www.erdcloud.com/d/QazSeEKFscK4yRnYN)
 
-### ✏ 학습
-- [Web Server & Web Application Server](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84%EC%99%80-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%84%9C%EB%B2%84)
-- [B-Tree](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/B-Tree)
-
 ### 🚥 규칙
 - [Ground Rule](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/Ground-Rule)
 - [Naming Convention](https://github.com/boostcampwm-2021/WEB19_/wiki/Naming-Convention)
@@ -22,6 +18,7 @@
 ### 📔 학습
 - [IntersectionObserver](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/IntersectionObserver)
 - [B-Tree](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/B-Tree)
+- [Web Server & Web Application Server](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84%EC%99%80-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%84%9C%EB%B2%84)
 ### 🕙 데일리 스크럼
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
 - [10월 27일 수요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1027-Daily-Scrum)
