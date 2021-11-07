@@ -1,4 +1,4 @@
-이미지가 깨지니 아래 notion링크로 이동 바람
+이미지가 깨지니 아래 notion링크로 이동 바람 <br>
 https://teal-poultry-405.notion.site/B-B-cde90e43940f42ed95242dfab453b8fd
 
 # B-Tree
