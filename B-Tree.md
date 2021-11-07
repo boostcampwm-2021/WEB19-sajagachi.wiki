@@ -11,8 +11,8 @@
 - 최소차수는 자식 수의 하한 값이며, 최소차수가 t라면 M = 2t - 1을 만족한다 (최소차수 t가 2라면 3차 B트리이며, Key의 하한은 1개이다)
 
 ## 3차 B 트리의 예
-![](https://i.imgur.com/bkKosMu.png)
 
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled.png)
 
 - 각 key의 앞 쪽 포인터는, 해당 key 보다 작은 key를 가르키는 포인터가 존재한다.
 - 각 key의 뒤 쪽 포인터는, 해당 key 보다 큰 key를 가르키는 포인터가 존재한다.
@@ -27,7 +27,7 @@
     - 검색하는 key들의 대소관계를 비교하여 k값이 해당하는 자식으로 내려간다
 2. 리프노드에 도달할 때 까지 1번을 반복한다, 만약 리프노드에 도달하여 k와 같은 key가 없을 경우, 검색을 실패한다. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ac343674-f6b4-4672-989b-7f87221c3e0e/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%201.png)
 
 위의 예시에서 만약 k 값이 18이라고 한다면,
 
@@ -49,11 +49,11 @@
 
 9를 삽입하는 것을 예시로 한다. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/334c7151-d988-4b44-9151-3d43db4f3f79/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%202.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/12325ee5-a13b-471f-b8f2-d85c1aaa8456/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%203.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/85d603a3-71be-44f4-8c76-92d2936db78f/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%204.png)
 
 블로그에 예시가 워낙 좋기 때문에 그대로 가지고 온다.
 
@@ -67,29 +67,29 @@
     - 왼쪽 키들은 왼쪽 자식으로, 오른쪽 키들은, 오른쪽 자식으로 분할
 3. 또한 해당 부모노드를 검사해서 또 다시 가득 찼다면, 부모노드도 1,2 과정을 반복한다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2a5ce8c5-324a-46ab-8db4-850be66b5aac/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%205.png)
 
 case 1에서와 똑같이 검색하며 리프노드에 도달할 때 까지 나아간다. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/998b9ddc-19ef-4afb-91b5-b8974ac4cf83/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%206.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9f29cdfc-12f6-4d0e-95c0-2f4489df08a7/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%207.png)
 
 이후 리프노드에 도달하면, 해당하는 위치에 삽입하고, 이후 중앙값을 찾는다 (12)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f65c83f2-a994-4a78-84d4-ac17a03e6096/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%208.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/91e4982b-dab0-437d-8d71-8617615230c4/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%209.png)
 
 이후 마찬가지로 리프노드의 부모인 12, 14, 17이 들어있는 노드도 중앙값을 기준으로 분할을 진행한다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/67d637fc-2452-44c0-b9a5-5c72e896b5d8/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2010.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f165305e-f07a-4649-8b2f-add1a3ca0537/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2011.png)
 
 또 마찬가지로 부모노드의 최대 key의 개수가 초과되었으므로, 분할을 진행한다. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/62f79372-ea2e-4fc2-9d3e-b91db2ed9c92/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2012.png)
 
 다음과 같이 depth가 하나 증가한 2차 B트리가 완성되었다.
 
@@ -111,7 +111,7 @@ case 1에서와 똑같이 검색하며 리프노드에 도달할 때 까지 나�
     - 부모 key 값으로 k를 대체한다.
     - 이후 형제노드가 왼쪽 형제라면 가장 큰 값을, 오른쪽 형제라면 가장 작은 값을 부모 key로 대체한다 (트리 균형 조정)
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a470012-fa5c-4d2c-a317-a618dedb13f7/Untitled.png)
+        ![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2013.png)
         
 
 다음과 같은 방법으로, 최소 노드의 개수를 만족시키며 B트리의 균형을 유지시킨다. 
@@ -119,7 +119,7 @@ case 1에서와 똑같이 검색하며 리프노드에 도달할 때 까지 나�
 - 1.3 왼쪽, 오른쪽 형제 노드의 key가 최소 key 개수이고, 부모노드의 key가 최소개수 이상일 때
     - k를 삭제한 후, 부모 Key를 형제노드와 병합한다 (부모노드는 줄어들게 된다).
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e7121a89-d4ce-4c78-9d84-065f94639ab1/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2014.png)
 
 - case 1.4) 자신과 형제, 부모 노드의 key 개수가 모두 최소일 때
     - 트리의 높이가 줄어드는 경우이므로 재 구조화 과정이 일어난다.
@@ -131,7 +131,7 @@ case 1에서와 똑같이 검색하며 리프노드에 도달할 때 까지 나�
 1. 현재 노드의 `inorder predecessor` 또는 `inorder successor`와 *k*의 자리를 바꿉니다.
 2. 리프노드의 *k*를 삭제하게 되면, 리프노드가 삭제 되었을 때의 조건으로 변합니다. 삭제한 리프노드에 대해서 case 1 조건으로 이동합니다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/07e51b14-99de-4ecc-a563-80be51f0986c/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2015.png)
 
 이후 10의 노드가 삭제 되었을 때의 조건으로 만약 트리 균형이 필요할 경우 진행한다. 
 
@@ -145,16 +145,10 @@ case 1에서와 똑같이 검색하며 리프노드에 도달할 때 까지 나�
 
   3. -2 형제노드가 새로 구성되어도 부모노드의 개수가 최소 key의 개수보다 작아진다면 해당 노드에 다시 2번 과정을 반복한다. 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/86dc71e9-2cb9-452b-bc25-b8d2d194b42b/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2016.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b911ba4f-e1eb-43c4-9b63-61234a4b2e13/Untitled.png)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2017.png)
 
 +++++
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f9d9dd63-b707-4742-a3f7-50bc491f3df3/Untitled.png)
-
-출처 : 
-
-[https://velog.io/@emplam27/자료구조-그림으로-알아보는-B-Tree](https://velog.io/@emplam27/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EA%B7%B8%EB%A6%BC%EC%9C%BC%EB%A1%9C-%EC%95%8C%EC%95%84%EB%B3%B4%EB%8A%94-B-Tree)
-
-[https://ju-hy.tistory.com/106](https://ju-hy.tistory.com/106)
+![Untitled](B%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5,%20B+%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%B5%20aa98b91fd7a242c292d0faa15f64cf21/Untitled%2018.png)
