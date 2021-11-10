@@ -85,3 +85,9 @@ MySQL Workbench에서 Visual Explain 보기
 단순히 쿼리를 실행할때마다 하단에 출력되는 소요 시간을 볼 수도 있겠지만, 다음과 같이 프로파일링 기능을 켜는 방법도 있다고 한다. (MySQL 최신 버전에서 작동하지 않을 수 있음) 시간 측정을 하기 전에 충분히 많은 레코드를 생성해두어야 하겠다. 대충 100만개 정도?
 
 [Measuring actual MySQL query time](https://stackoverflow.com/questions/11274892/measuring-actual-mysql-query-time)
+
+## 최적화 작업 전후 비교
+
+| Before | After |
+| :---: | :---: |
+|![before](https://user-images.githubusercontent.com/76616101/141135719-3a43eed3-4bd6-42e2-aa54-de7a3b5ca3a0.gif)|![after](https://user-images.githubusercontent.com/76616101/141135761-0e6606cc-8241-467b-8c9a-2a761f0bcc56.gif)|
