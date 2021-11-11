@@ -22,6 +22,7 @@
 - [Web Server & Web Application Server](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84%EC%99%80-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%84%9C%EB%B2%84)
 - [Query Optimization (1)](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/Query-Optimization-(1))
 - [Query Optimization (2)](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/Query-Optimization-(2))
+- [M1 Mac에서 link preview generator 설치 중 발생하는 오류](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/M1-Mac%EC%97%90%EC%84%9C-link-preview-generator-%EC%84%A4%EC%B9%98-%EC%A4%91-%EB%B0%9C%EC%83%9D%ED%95%98%EB%8A%94-%EC%98%A4%EB%A5%98)
 
 ### 🕙 데일리 스크럼
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
