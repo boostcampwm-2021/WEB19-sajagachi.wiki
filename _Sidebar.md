@@ -5,6 +5,7 @@
 - [스토리](https://docs.google.com/spreadsheets/d/1cXYQpNHGweEUXEMGLWghVJOcbHzv6ascIwQowCPS3Ys/edit#gid=0)
 - [API](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/API-%EC%84%A4%EA%B3%84)
 - [ERD](https://www.erdcloud.com/d/QazSeEKFscK4yRnYN)
+- [쿼리최적화 결과](https://docs.google.com/spreadsheets/d/1r7kQ2-h5sCnITQiX2IcoZvh0PKRtarYViP0n9tWEThY/edit#gid=0)
 
 ### 🚥 규칙
 - [Ground Rule](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/Ground-Rule)
