@@ -43,7 +43,7 @@ Route 컴포넌트의 component 속성이 사라지고 element 속성이 생겼�
 <Route path="/" element={<Home />} />
 ```
 
-## 상대 경로
+## 상대 경로 사용 가능
 
 ```jsx
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
