@@ -84,3 +84,8 @@ artillery report -o report.html report.json
 |            |            |
 | ---------- | ---------- |
 | ![](https://user-images.githubusercontent.com/76616101/141692538-45c7c593-35b1-4361-bf59-d217c3ec1040.png) | ![](https://user-images.githubusercontent.com/76616101/141692539-750b69a9-acac-46c5-ab52-29c67e387891.png) |
+
+## 참고 자료
+
+- [Artillery User Guide](https://artillery.io/docs/guides/overview/welcome.html)
+- [Artillery를 이용한 스트레스 테스트](https://blog.outsider.ne.kr/1238)
