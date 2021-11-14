@@ -1,8 +1,12 @@
-# Artillery: Performance testing tool
+<div align="center">
+  <img src="https://artillery.io/images/artillery-logo-square.png" /><br />
+  <a href="https://artillery.io/"><b>Artillery</b></a>
+</div>
+<br />
 
-[Artillery](https://artillery.io/)는 가볍고 편하게 쓸 수 있는 스트레스 테스트 툴이다. Node.js로 작성되었다고 한다.
+Artillery는 가볍고 편하게 쓸 수 있는 스트레스 테스트 툴이다. Node.js로 작성되었다고 한다.
 
-더 파워풀하고 정교한 테스트를 수행할 수 있는 도구들도 있겠지만, 간단한 테스트 정도는 Artillery로 충분히 커버할 수 있는 것 같다. (적으며 생각해보니 실무에서는 어떤 테스팅 도구를 사용하는지도 궁금해진다.)
+더 파워풀하고 정교한 테스트를 수행할 수 있는 도구들도 있겠지만, 간단한 테스트 정도는 Artillery로 충분히 커버할 수 있는 것 같다. (적으며 생각해보니 실무에서는 어떤 테스팅 도구를 사용하는지도 궁금해진다.) 사자같이 프로젝트의 목표 중 하나가 서버의 성능과 안정성인만큼, 스트레스 테스트 도구인 Artillery가 서버의 성능 개선 작업에 도움을 줄 수 있을 것으로 보인다.
 
 ## 설치
 
@@ -77,4 +81,4 @@ artillery report -o report.html report.json
 
 |            |            |
 | ---------- | ---------- |
-| ![](1.png) | ![](2.png) |
+| ![](https://user-images.githubusercontent.com/76616101/141692538-45c7c593-35b1-4361-bf59-d217c3ec1040.png) | ![](https://user-images.githubusercontent.com/76616101/141692539-750b69a9-acac-46c5-ab52-29c67e387891.png) |
