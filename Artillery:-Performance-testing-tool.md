@@ -1,6 +1,8 @@
 <div align="center">
   <img src="https://artillery.io/images/artillery-logo-square.png" /><br />
   <a href="https://artillery.io/"><b>Artillery</b></a>
+  <span>&nbsp;|&nbsp;</span>
+  <a href="https://artillery.io/docs/guides/overview/welcome.html"><b>공식 문서</b></a>
 </div>
 <br />
 
