@@ -106,6 +106,10 @@ Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token �
 
 해커가 Refresh Token을 탈취하면 서버에 Access Token의 재발급을 요청할 수 있기 때문에, Refresh Token 방식 자체가 무용지물이 될 것이다. 클라이언트에서 Refresh Token을 안전하게 보관할 수 있는 방법에는 어떤 것들이 있을까? 추가로, Refresh Token이 탈취당한 경우의 안전 대책이 있을까?
 
+> Refresh Token을 저장하는 위치에 대해 조사해보았다. 첫 번째는 브라우저의 Local Storage에 저장하는 것인데, 자바스크립트로 Local Storage에 쉽게 접근할 수 있기 때문에 XSS 공격에 취약하다. 두 번째는 브라우저의 쿠키에 저장하는 것인데, `HttpOnly` 옵션을 적용하면 XSS 공격을 방지할 수 있고 CSRF 공격 방지(Referrer 검증, CSRF 토큰, Double Submit Cookie)까지 해주면 나름 괜찮은 방식으로 보였다.
+>
+> 하지만 결국 클라이언트에 저장하는 것은 한계가 있는 것인지 세션, DB와 같이 서버에 저장하는 방법도 사용하는 것 같다. 그런데 만약 세션을 사용한다고 치면, 세션 아이디가 노출되었을때 위험해지는 것은 아닐까?
+
 ## 참고자료
 
 - https://velopert.com/2389
