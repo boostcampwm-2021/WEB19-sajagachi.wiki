@@ -104,7 +104,7 @@ Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token �
 
 ### 3) Refresh Token을 안전하게 보관하는 방법
 
-해커가 Refresh Token을 탈취하면 서버에 Access Token의 재발급을 요청할 수 있기 때문에, 이 방식 자체가 무용지물이 될 것이다. Refresh Token을 브라우저에 안전하게 보관할 수 있는 방법에는 어떤 것들이 있을까?
+해커가 Refresh Token을 탈취하면 서버에 Access Token의 재발급을 요청할 수 있기 때문에, Refresh Token 방식 자체가 무용지물이 될 것이다. Refresh Token을 브라우저에 안전하게 보관할 수 있는 방법에는 어떤 것들이 있을까?
 
 ## 참고자료
 
