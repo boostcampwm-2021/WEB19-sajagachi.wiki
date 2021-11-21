@@ -96,6 +96,16 @@ Header도 마찬가지지만, Payload는 Base64로 인코딩이 되는 것 뿐�
 >
 > Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token 자체가 탈취당하는 경우도 고려해야할 것이기 때문이다.
 
+일단 몇 가지 서비스의 토큰 유효 기간을 조사해보았다. 아무래도 자체 로그인보다는 OAuth 인증의 토큰 유효 기간 정도만 안내가 되어있는 것 같다.
+
+|서비스|Access Token|Refresh Token|
+|:---:|:---:|:---:|
+|[카카오 OAuth](https://developers.kakao.com/docs/latest/ko/kakaologin/common#%ED%86%A0%ED%81%B0-%EC%A0%95%EB%B3%B4)|JavaScript 2시간, REST API 6시간|2달 (유효기간 1달 남은 시점부터 갱신 가능)|
+|[네이버 OAuth](https://developers.naver.com/docs/login/web/web.md)|1시간|확인 불가|
+|[Facebook OAuth](https://developers.facebook.com/docs/facebook-login/access-tokens#usertokens)|약(?) 1~2시간|약 60일|
+|[Google OAuth](https://developers.google.com/identity/protocols/oauth2#expiration)|1시간 추정|최대 6달|
+||||
+
 ### 2) 여전히 정보의 탈취를 막을 수 없는 것 아닐까?
 
 > 나는 Refresh Token 방식을 Access Token의 유효 기간을 줄이기 위한 것으로 이해하고 있다. 즉, Refresh Token 방식의 핵심은 해커가 Access Token으로 사용자의 정보를 빼내는데 사용할 수 있는 시간을 줄이는 것이다.
