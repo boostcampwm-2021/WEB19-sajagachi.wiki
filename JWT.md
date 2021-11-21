@@ -65,7 +65,7 @@ Header도 마찬가지지만, Payload는 Base64로 인코딩이 되는 것 뿐�
 3. 비밀키와 Header에서 지정한 알고리즘을 통해 암호화한다.
 4. 암호화된 값을 Base64로 인코딩
 
-Signature는 Header와 Payload를 암호화한 값이므로, 비밀키가 노출되지 않는 한 토큰의 내용을 임의로 조작할 수 없다.
+즉 Signature는 Header와 Payload를 암호화한 값이므로, 비밀키가 노출되지 않는 한 토큰의 내용을 임의로 조작할 수 없다.
 
 ## JWT의 장점과 단점
 
