@@ -88,27 +88,27 @@ Header도 마찬가지지만, Payload는 Base64로 인코딩이 되는 것 뿐�
 
 ### 1) Access Token과 Refresh Token의 적절한 유효 기간은?
 
-Access Token과 Refresh Token 유효 기간의 적정선은 어디일까?
-
-Access Token의 유효 기간을 너무 짧게 잡으면 재발급이 자주 발생하여 서버의 부담이 증가할 것이다. 서버는 Access Token의 재발급을 위해 DB에 저장해둔 Refresh Token을 확인하거나, Token의 암호화 과정을 거쳐야 하기 때문이다.
-
-Access Token의 유효 기간을 너무 길게 잡으면 토큰이 탈취당하는 경우 사용자의 정보가 더 오랫동안 위험에 노출된다. Refresh Token을 사용하는 의미가 흐려지기도 하고..
-
-Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token 자체가 탈취당하는 경우도 고려해야할 것이기 때문이다.
+> Access Token과 Refresh Token 유효 기간의 적정선은 어디일까?
+>
+> Access Token의 유효 기간을 너무 짧게 잡으면 재발급이 자주 발생하여 서버의 부담이 증가할 것이다. 서버는 Access Token의 재발급을 위해 DB에 저장해둔 Refresh Token을 확인하거나, Token의 암호화 과정을 거쳐야 하기 때문이다.
+>
+> Access Token의 유효 기간을 너무 길게 잡으면 토큰이 탈취당하는 경우 사용자의 정보가 더 오랫동안 위험에 노출된다. Refresh Token을 사용하는 의미가 흐려지기도 하고..
+>
+> Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token 자체가 탈취당하는 경우도 고려해야할 것이기 때문이다.
 
 ### 2) 여전히 정보의 탈취를 막을 수 없는 것 아닐까?
 
-나는 Refresh Token 방식을 Access Token의 유효 기간을 줄이기 위한 것으로 이해하고 있다. 즉, Refresh Token 방식의 핵심은 해커가 Access Token으로 사용자의 정보를 빼내는데 사용할 수 있는 시간을 줄이는 것이다.
-
-그런데 유효 기간을 줄인다고 해서 정보의 유출을 막을 수 있는 것인지 의문이 들었다. 가령 Access Token의 유효 기간이 5분이라고 해도, 5분 안에 정보가 유출될 수 있는 것 아닐까? Access Token의 유효 기간을 5분보다 더 줄여간다고 해도, 해커의 여유 시간은 줄어들겠지만 그 Trade-off로 서버의 부담은 증가하고 Access Token의 의미는 흐려져간다.
+> 나는 Refresh Token 방식을 Access Token의 유효 기간을 줄이기 위한 것으로 이해하고 있다. 즉, Refresh Token 방식의 핵심은 해커가 Access Token으로 사용자의 정보를 빼내는데 사용할 수 있는 시간을 줄이는 것이다.
+>
+> 그런데 유효 기간을 줄인다고 해서 정보의 유출을 막을 수 있는 것인지 의문이 들었다. 가령 Access Token의 유효 기간이 5분이라고 해도, 5분 안에 정보가 유출될 수 있는 것 아닐까? Access Token의 유효 기간을 5분보다 더 줄여간다고 해도, 해커의 여유 시간은 줄어들겠지만 그 Trade-off로 서버의 부담은 증가하고 Access Token의 의미는 흐려져간다.
 
 ### 3) 클라이언트에서 Refresh Token을 안전하게 보관하는 방법
 
-해커가 Refresh Token을 탈취하면 서버에 Access Token의 재발급을 요청할 수 있기 때문에, Refresh Token 방식 자체가 무용지물이 될 것이다. 클라이언트에서 Refresh Token을 안전하게 보관할 수 있는 방법에는 어떤 것들이 있을까? 추가로, Refresh Token이 탈취당한 경우의 안전 대책이 있을까?
+> 해커가 Refresh Token을 탈취하면 서버에 Access Token의 재발급을 요청할 수 있기 때문에, Refresh Token 방식 자체가 무용지물이 될 것이다. 클라이언트에서 Refresh Token을 안전하게 보관할 수 있는 방법에는 어떤 것들이 있을까? 추가로, Refresh Token이 탈취당한 경우의 안전 대책이 있을까?
 
-> Refresh Token을 저장하는 위치에 대해 조사해보았다. 첫 번째는 브라우저의 Local Storage에 저장하는 것인데, 자바스크립트로 Local Storage에 쉽게 접근할 수 있기 때문에 XSS 공격에 취약하다. 두 번째는 브라우저의 쿠키에 저장하는 것인데, `HttpOnly` 옵션을 적용하면 XSS 공격을 방지할 수 있고 CSRF 공격 방지(Referrer 검증, CSRF 토큰, Double Submit Cookie)까지 해주면 나름 괜찮은 방식으로 보였다.
->
-> 하지만 결국 클라이언트에 저장하는 것은 한계가 있는 것인지 세션, DB와 같이 서버에 저장하는 방법도 사용하는 것 같다. 그런데 만약 세션을 사용한다고 치면, 세션 아이디가 노출되었을때 위험해지는 것은 아닐까?
+Refresh Token을 저장하는 위치에 대해 조사해보았다. 첫 번째는 브라우저의 Local Storage에 저장하는 것인데, 자바스크립트로 Local Storage에 쉽게 접근할 수 있기 때문에 XSS 공격에 취약하다. 두 번째는 브라우저의 쿠키에 저장하는 것인데, `HttpOnly` 옵션을 적용하면 XSS 공격을 방지할 수 있고 CSRF 공격 방지(Referrer 검증, CSRF 토큰, Double Submit Cookie)까지 해주면 나름 괜찮은 방식으로 보였다.
+
+하지만 결국 클라이언트에 저장하는 것은 한계가 있는 것인지 세션, DB와 같이 서버에 저장하는 방법도 사용하는 것 같다. 그런데 만약 세션을 사용한다고 치면, 세션 아이디가 노출되었을때 위험해지는 것은 아닐까?
 
 ## 참고자료
 
