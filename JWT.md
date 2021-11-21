@@ -98,7 +98,7 @@ Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token �
 
 ### 2) 여전히 정보의 탈취를 막을 수 없는 것 아닐까?
 
-Refresh Token 방식은 Access Token의 유효 기간을 줄이기 위한 것으로 이해하고 있다. 즉, Refresh Token 방식의 핵심은 해커가 Access Token으로 사용자의 정보를 빼내는데 사용할 수 있는 시간을 줄이는 것이다.
+나는 Refresh Token 방식을 Access Token의 유효 기간을 줄이기 위한 것으로 이해하고 있다. 즉, Refresh Token 방식의 핵심은 해커가 Access Token으로 사용자의 정보를 빼내는데 사용할 수 있는 시간을 줄이는 것이다.
 
 그런데 유효 기간을 줄인다고 해서 정보의 유출을 막을 수 있는 것인지 의문이 들었다. 가령 Access Token의 유효 기간이 5분이라고 해도, 5분 안에 정보가 유출될 수 있는 것 아닐까? Access Token의 유효 기간을 5분보다 더 줄여간다고 해도, 해커의 여유 시간은 줄어들겠지만 그 Trade-off로 서버의 부담은 증가하고 Access Token의 의미는 흐려져간다.
 
