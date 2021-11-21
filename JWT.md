@@ -111,3 +111,4 @@ Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token �
 - https://velopert.com/2389
 - https://mangkyu.tistory.com/56
 - https://lewisxyz000.tistory.com/25
+- https://velog.io/@kshired/Express%EC%97%90%EC%84%9C-JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0-Access-Token%EA%B3%BC-Refresh-Token
