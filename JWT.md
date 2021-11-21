@@ -80,6 +80,32 @@ Header도 마찬가지지만, Payload는 Base64로 인코딩이 되는 것 뿐�
 - Payload가 기본적으로 암호화되어 있지 않으므로, 토큰이 탈취되면 정보가 노출될 수 있다. JWE(JSON Web Encryption)로 암호화하거나 Payload에 중요한 데이터를 넣지 말아야 한다.
 - 한 번 발급되면 유효기간이 완료될때까지는 계속 사용할 수 있다. 유효기간이 끝나기 전에 서버에서 토큰을 임의로 만료시키고 싶다면 서버에서 블랙리스트를 관리해야 하는데, 매 요청마다 블랙리스트를 조회하게 되므로 서버의 부하가 커지고 JWT의 장점이 일부 희석되어 버리는 문제가 있다.
 
+## Refresh Token을 사용하는 방법
+
+기존의 Access Token만을 사용하는 방법은 토큰이 탈취당했을 경우, 토큰의 유효기간이 만료되기 전까지 정보가 탈취되는 것을 막을 수 없다는 문제가 있다. 이를 위해 단순히 토큰의 유효기간을 줄여버리면 사용자가 Access Token을 얻기 위해 더 자주 로그인을 해야 하므로, 사용자가 불편해진다.
+
+이 문제를 해결하기 위해, 유효 기간이 짧은 Access Token과 유효 기간이 더 긴 Refresh Token 두 가지를 모두 사용한다. 최초 토큰 발급시 서버에서 Access Token과 함께 Refresh Token을 발급해 클라이언트에 전달하고, Access Token이 만료되면 클라이언트에서 Refresh Token을 제출해 Access Token을 재발급 받는다. 자세한 내용은 [해당 링크](https://velog.io/@kshired/Express%EC%97%90%EC%84%9C-JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0-Access-Token%EA%B3%BC-Refresh-Token)에서 매우 잘 설명하고 있는 것 같고, 여기에서는 Refresh Token 방식에 대한 개인적인 궁금증과 의구심에 더 초점을 맞추고 싶다.
+
+### 1) Access Token과 Refresh Token의 적절한 유효 기간은?
+
+Access Token과 Refresh Token 유효 기간의 적정선은 어디일까?
+
+Access Token의 유효 기간을 너무 짧게 잡으면 재발급이 자주 발생하여 서버의 부담이 증가할 것이다. 서버는 Access Token의 재발급을 위해 DB에 저장해둔 Refresh Token을 확인하거나, Token의 암호화 과정을 거쳐야 하기 때문이다.
+
+Access Token의 유효 기간을 너무 길게 잡으면 토큰이 탈취당하는 경우 사용자의 정보가 더 오랫동안 위험에 노출된다. Refresh Token을 사용하는 의미가 흐려지기도 하고..
+
+Refresh Token도 적절한 유효 기간이 필요할 것이다. Refresh Token 자체가 탈취당하는 경우도 고려해야할 것이기 때문이다.
+
+### 2) 여전히 정보의 탈취를 막을 수 없는 것 아닐까?
+
+Refresh Token 방식은 Access Token의 유효 기간을 줄이기 위한 것으로 이해하고 있다. 즉, Refresh Token 방식의 핵심은 해커가 Access Token으로 사용자의 정보를 빼내는데 사용할 수 있는 시간을 줄이는 것이다.
+
+그런데 유효 기간을 줄인다고 해서 정보의 유출을 막을 수 있는 것인지 의문이 들었다. 가령 Access Token의 유효 기간이 5분이라고 해도, 5분 안에 정보가 유출될 수 있는 것 아닐까? Access Token의 유효 기간을 5분보다 더 줄여간다고 해도, 해커의 여유 시간은 줄어들겠지만 그 Trade-off로 서버의 부담은 증가하고 Access Token의 의미는 흐려져간다.
+
+### 3) Refresh Token을 안전하게 보관하는 방법
+
+해커가 Refresh Token을 탈취하면 서버에 Access Token의 재발급을 요청할 수 있기 때문에, 이 방식 자체가 무용지물이 될 것이다. Refresh Token을 브라우저에 안전하게 보관할 수 있는 방법에는 어떤 것들이 있을까?
+
 ## 참고자료
 
 - https://velopert.com/2389
