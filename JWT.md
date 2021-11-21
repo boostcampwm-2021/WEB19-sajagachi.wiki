@@ -104,7 +104,6 @@ Header도 마찬가지지만, Payload는 Base64로 인코딩이 되는 것 뿐�
 |[네이버 OAuth](https://developers.naver.com/docs/login/web/web.md)|1시간|확인 불가|
 |[Facebook OAuth](https://developers.facebook.com/docs/facebook-login/access-tokens#usertokens)|약(?) 1~2시간|약 60일|
 |[Google OAuth](https://developers.google.com/identity/protocols/oauth2#expiration)|1시간 추정|최대 6달|
-||||
 
 ### 2) 여전히 정보의 탈취를 막을 수 없는 것 아닐까?
 
