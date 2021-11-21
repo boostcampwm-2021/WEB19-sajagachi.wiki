@@ -84,7 +84,7 @@ Header도 마찬가지지만, Payload는 Base64로 인코딩이 되는 것 뿐�
 
 기존의 Access Token만을 사용하는 방법은 토큰이 탈취당했을 경우, 토큰의 유효기간이 만료되기 전까지 정보가 탈취되는 것을 막을 수 없다는 문제가 있다. 이를 위해 단순히 토큰의 유효기간을 줄여버리면 사용자가 Access Token을 얻기 위해 더 자주 로그인을 해야 하므로, 사용자가 불편해진다.
 
-이 문제를 해결하기 위해, 유효 기간이 짧은 Access Token과 유효 기간이 더 긴 Refresh Token 두 가지를 모두 사용한다. 최초 토큰 발급시 서버에서 Access Token과 함께 Refresh Token을 발급해 클라이언트에 전달하고, Access Token이 만료되면 클라이언트에서 Refresh Token을 제출해 Access Token을 재발급 받는다. 자세한 내용은 [해당 링크](https://velog.io/@kshired/Express%EC%97%90%EC%84%9C-JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0-Access-Token%EA%B3%BC-Refresh-Token)에서 매우 잘 설명하고 있는 것 같고, 여기에서는 Refresh Token 방식에 대한 개인적인 궁금증과 의구심에 더 초점을 맞추고 싶다.
+이 문제를 해결하기 위해, 유효 기간이 짧은 Access Token과 유효 기간이 더 긴 Refresh Token 두 가지를 모두 사용한다. 최초 토큰 발급시 서버에서 Access Token과 함께 Refresh Token을 발급해 클라이언트에 전달하고, Access Token이 만료되면 클라이언트에서 Refresh Token을 제출해 Access Token을 재발급 받는다. 자세한 내용은 [해당 링크](https://velog.io/@kshired/Express%EC%97%90%EC%84%9C-JWT%EB%A1%9C-%EC%9D%B8%EC%A6%9D%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0-Access-Token%EA%B3%BC-Refresh-Token)에서 매우 잘 설명하고 있는 것 같고, 내 글에서는 Refresh Token 방식에 대한 개인적인 궁금증과 의구심에 더 초점을 맞추고 싶다.
 
 ### 1) Access Token과 Refresh Token의 적절한 유효 기간은?
 
