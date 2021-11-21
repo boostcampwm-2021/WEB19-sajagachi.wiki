@@ -29,6 +29,7 @@
 - [react-router-dom](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/react-router-dom-v6)
 - [Artillery: Performance testing tool](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/Artillery:-Performance-testing-tool)
 - [JWT](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/JWT)
+- [LinkPreview](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/Link-Preview)
 
 ### 🕙 데일리 스크럼
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
