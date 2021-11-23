@@ -46,7 +46,7 @@
 - [11월 16일 화요일](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/1116-Daily-Scrum)
 - [11월 17일 수요일](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/1107-Daily-Scrum)
 - [11월 18일 목요일](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/1118-Daily-Scrum)
-
+- [11월 23일 화요일](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/1123-Daily-Scrum)
 ### 💭 회고록
 - [1주차](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [2주차](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
