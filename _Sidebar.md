@@ -32,7 +32,7 @@
 - [JWT](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/JWT)
 - [LinkPreview](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/Link-Preview)
 - [SWR](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/SWR)
-
+- [쿼리성능향상&무한스크롤](https://docs.google.com/presentation/d/16AgBI1z3sh653SrY1dDgOk-RGdRUgay0hO4FMSUBuzg/edit?usp=sharing)
 ### 🕙 데일리 스크럼
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
 - [10월 27일 수요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1027-Daily-Scrum)
