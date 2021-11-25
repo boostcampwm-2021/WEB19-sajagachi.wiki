@@ -31,6 +31,7 @@
 - [Artillery: Performance testing tool](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/Artillery:-Performance-testing-tool)
 - [JWT](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/JWT)
 - [LinkPreview](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/Link-Preview)
+- [SWR](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/SWR)
 
 ### 🕙 데일리 스크럼
 - [10월 26일 화요일](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/1026-Daily-Scrum)
