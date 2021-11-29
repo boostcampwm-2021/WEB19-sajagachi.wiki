@@ -18,6 +18,7 @@
 - [3주차](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [4주차](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [5주차](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [6주차](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 ### 📔 학습
 - [IntersectionObserver](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/IntersectionObserver)
