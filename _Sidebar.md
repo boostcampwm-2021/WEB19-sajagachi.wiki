@@ -8,7 +8,7 @@
 - [쿼리최적화 결과](https://docs.google.com/spreadsheets/d/1r7kQ2-h5sCnITQiX2IcoZvh0PKRtarYViP0n9tWEThY/edit#gid=0)
 
 ### 🚥 규칙
-- [Ground Rule](https://github.com/boostcampwm-2021/WEB19-harmony/wiki/Ground-Rule)
+- [Ground Rule](https://github.com/boostcampwm-2021/WEB19-sajagachi/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [Naming Convention](https://github.com/boostcampwm-2021/WEB19_/wiki/Naming-Convention)
 - [Commit Rule](https://github.com/boostcampwm-2021/WEB19_/wiki/Commit-Rule)
 - [Branch Rule](https://github.com/boostcampwm-2021/WEB19_/wiki/Branch-Rule)
