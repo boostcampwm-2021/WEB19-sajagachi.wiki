@@ -72,3 +72,5 @@
 - [3주차](https://www.youtube.com/watch?v=J4edtcycJmw)
 - [4주차](https://www.youtube.com/watch?v=v3YhaVOtS9Q)
 - [5주차](https://www.youtube.com/watch?v=ILcFy450VTQ)
+- [최종 데모](https://www.youtube.com/watch?v=U4Dg0txMzIA&t=5s)
+- [기능 소개](https://www.youtube.com/watch?v=4Ukj7nWa9hg)
