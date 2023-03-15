@@ -4,4 +4,4 @@
 
 ## 링크
 
-![ERDCloud](https://www.erdcloud.com/d/QazSeEKFscK4yRnYN)
+[ERDCloud](https://www.erdcloud.com/d/QazSeEKFscK4yRnYN)
